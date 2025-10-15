@@ -81,7 +81,7 @@ footer{
     }
 }
 /*celular*/
-@media screen and (max-width:679) {
+@media screen and (max-width:679px) {
     nav{
         flex-direction: column;
         flex-wrap: wrap;
@@ -99,4 +99,5 @@ footer{
     footer{
         padding: 20% 40%;
     }
+
 }
